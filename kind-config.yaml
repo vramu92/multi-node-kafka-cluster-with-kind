@@ -1,0 +1,19 @@
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+
+name: kafka-cluster
+
+nodes:
+  - role: control-plane
+  - role: worker
+    extraMounts:
+      - hostPath: ./data/kafka-0
+        containerPath: /mnt/kafka-0
+  - role: worker
+    extraMounts:
+      - hostPath: ./data/kafka-1
+        containerPath: /mnt/kafka-1
+  - role: worker
+    extraMounts:
+      - hostPath: ./data/kafka-2
+        containerPath: /mnt/kafka-2
