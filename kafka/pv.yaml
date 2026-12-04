@@ -8,7 +8,7 @@ spec:
   accessModes:
     - ReadWriteOnce
   persistentVolumeReclaimPolicy: Retain
-  storageClassName: kafka-local
+  storageClassName: standard
   local:
     path: /mnt/kafka-0
   nodeAffinity:
@@ -31,7 +31,7 @@ spec:
   accessModes:
     - ReadWriteOnce
   persistentVolumeReclaimPolicy: Retain
-  storageClassName: kafka-local
+  storageClassName: standard
   local:
     path: /mnt/kafka-1
   nodeAffinity:
@@ -54,7 +54,7 @@ spec:
   accessModes:
     - ReadWriteOnce
   persistentVolumeReclaimPolicy: Retain
-  storageClassName: kafka-local
+  storageClassName: standard
   local:
     path: /mnt/kafka-2
   nodeAffinity:
